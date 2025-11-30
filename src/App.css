@@ -1,0 +1,33 @@
+body{
+  display: flex;
+  height: 95vh;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  background-color: aliceblue;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  /* align-items: center; */
+}
+.error{
+  color: red;
+  margin-bottom: 0;
+}
+input{
+  width: 80%;
+  border: 1px solid rgb(225, 217, 217);
+  padding: 5px;
+  border-radius: 5px;
+}
+.btn{
+  width: 83%;
+  background-color: blue;
+  color: white;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+}
